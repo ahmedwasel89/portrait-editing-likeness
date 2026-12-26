@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "portrait-editing-likeness",
+  "displayName": "Portrait Editing & Facial Likeness",
+  "version": "1.0.0",
+  "description": "Preserve exact facial identity and likeness when editing portraits, changing backgrounds, or turning mirror selfies into natural third-person photos. Pauses to ask for a clear face reference when needed. Supports Arabic and English.",
+  "author": {
+    "name": "ahmedwasel89",
+    "url": "https://github.com/ahmedwasel89"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahmedwasel89/portrait-editing-likeness"
+  },
+  "homepage": "https://github.com/ahmedwasel89/portrait-editing-likeness"
+}
